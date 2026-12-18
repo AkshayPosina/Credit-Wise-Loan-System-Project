@@ -9,9 +9,13 @@ The system analyzes various financial and personal attributes, including applica
 🛠️ Technologies Used:
 
 Programming Language: Python
+
 Data Manipulation: Pandas, NumPy
+
 Data Visualization: Matplotlib, Seaborn
+
 Machine Learning: Scikit-learn
+
 Development Environment: Jupyter Notebook
 
 🏆 Conclusion:
